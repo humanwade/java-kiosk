@@ -23,7 +23,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT ENAME, EPRICE FROM event  ";
 			PreparedStatement ps = con.prepareStatement(sql);
@@ -52,7 +52,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT BNAME, BPRICE FROM burger  ";
 			PreparedStatement ps = con.prepareStatement(sql);
@@ -81,7 +81,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT SNAME, SPRICE FROM side  ";
 			PreparedStatement ps = con.prepareStatement(sql);
@@ -110,7 +110,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT DNAME, DPRICE FROM drink  ";
 			PreparedStatement ps = con.prepareStatement(sql);
@@ -139,7 +139,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT SETNAME, SETPRICE FROM sett  ";
 			PreparedStatement ps = con.prepareStatement(sql);
@@ -168,7 +168,7 @@ public class ordermodel implements bdao {
 
 		try {
 			// 2. 연결 객체 얻어오기
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = "SELECT CNUM, CUSE, PERIOD  "
 					+ "FROM coupon  "
@@ -198,7 +198,7 @@ public class ordermodel implements bdao {
 		Connection con = null;
 
 		try {
-			con = DriverManager.getConnection("jdbc:mysql://192.168.2.24:3306/kioskProject", "wade", "password");
+			con = dbd.getConnection();
 
 			String sql = " INSERT INTO orderlist (PNAME, PRICE, AMOUNT)  "
 					   + "VALUES ( ? , ? , ? )  ";

@@ -35,6 +35,7 @@ public class ChartB {
             String cate = (String) temp.get(1);
             dataset.addValue(value, "메뉴별", cate);
         }
+        System.out.println(data);
         //------------------------------------------------------------------
         
         // 렌더링 생성 및 세팅
