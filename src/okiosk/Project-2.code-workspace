@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"name": "Project-2",
+			"path": ".."
+		},
+		{
+			"name": "아이콘",
+			"path": "../../../../Desktop/아이콘"
+		}
+	],
+	"settings": {
+		"java.project.referencedLibraries": [
+			"lib/**/*.jar",
+			"c:\\Users\\ict03_026\\Desktop\\mysql-connector-j-8.0.33.jar"
+		]
+	}
+}
